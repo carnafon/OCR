@@ -1,0 +1,30 @@
+
+paths:
+  train_labels: data/splits/train.tsv
+  val_labels: data/splits/val.tsv
+  test_labels: data/splits/test.tsv
+  onnx_dir: serving/onnx
+  outputs_dir: outputs
+
+recognizer_printed:
+  img_h: 32
+  img_w: 128
+  batch_size: 64
+  epochs: 50
+  lr: 1e-3
+  num_workers: 4
+
+recognizer_handwritten:
+  img_h: 48
+  img_w: 192
+  batch_size: 32
+  epochs: 80
+  lr: 1e-3
+  num_workers: 4
+
+detector:
+  img_long_side: 1024
+  batch_size: 4
+  epochs: 300
+  lr: 1e-3
+  backbone: resnet18

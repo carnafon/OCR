@@ -1,0 +1,40 @@
+
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OCR CIE (ES/EU/VAL)</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <header>
+    <h1>OCR – Certificados de Instalaciones Eléctricas</h1>
+  </header>
+
+  <main>
+    <section class="uploader">
+      <label for="file">Sube una imagen (JPG/PNG) del CIE</label>
+      <input id="file" type="file" accept="image/*" />
+      <div class="preview">
+        <img id="preview" alt="Vista previa" />
+      </div>
+      <div class="actions">
+        <button id="btn-ocr">Leer con OCR</button>
+      </div>
+      <div id="status"></div>
+    </section>
+
+    <section class="output">
+      <label for="text">Resultado OCR</label>
+      <textarea id="text" rows="12" placeholder="El texto reconocido aparecerá aquí..."></textarea>
+    </section>
+  </main>
+
+  <footer>
+    <small>On‑prem • ES/EU/VAL • Impreso + Manuscrito</small>
+  </footer>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

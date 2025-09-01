@@ -1,0 +1,5 @@
+
+# Instala primero torch+cuda adecuado desde https://pytorch.org/get-started/locally/
+# Luego:
+-f requirements.txt
+onnxruntime-gpu
